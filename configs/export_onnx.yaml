@@ -1,0 +1,12 @@
+defaults:
+  - preprocessing: basic
+  - model: crnn
+  - _self_
+
+export:
+  checkpoint_path: AUTO
+  onnx_path: artifacts/model.onnx
+  opset: 17
+
+artifacts:
+  dir: artifacts

@@ -1,0 +1,15 @@
+schema: '2.0'
+stages:
+  get_data:
+    cmd: python scripts/download_data.py data/raw
+    deps:
+    - path: scripts/download_data.py
+      hash: md5
+      md5: 2908f1e590f8f142a4e2f3bdfec40582
+      size: 1438
+    outs:
+    - path: data/raw
+      hash: md5
+      md5: da49e19ad8dda47d660ba0ef759716d9.dir
+      size: 48158266
+      nfiles: 8822

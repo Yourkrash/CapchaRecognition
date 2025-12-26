@@ -1,0 +1,5 @@
+# @package _global_
+
+optim:
+  lr: 0.001
+  weight_decay: 0.0001

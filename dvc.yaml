@@ -1,0 +1,7 @@
+stages:
+  get_data:
+    cmd: python scripts/download_data.py data/raw
+    deps:
+      - scripts/download_data.py
+    outs:
+      - data/raw

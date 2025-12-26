@@ -1,0 +1,12 @@
+defaults:
+  - preprocessing: basic
+  - _self_
+
+serving:
+  onnx_path: artifacts/model.onnx
+  model_repo_dir: triton_repo
+  model_name: captcha_crnn
+  max_batch_size: 16
+
+artifacts:
+  dir: artifacts

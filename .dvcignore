@@ -1,0 +1,7 @@
+.venv
+outputs
+multirun
+mlruns
+checkpoints
+artifacts
+models

@@ -1,0 +1,14 @@
+defaults:
+  - data: local
+  - preprocessing: basic
+  - _self_
+
+infer:
+  onnx_path: AUTO
+  providers: ["CPUExecutionProvider"]
+  input_dir: data/infer_samples
+  output_path: artifacts/predictions.csv
+  batch_size: 32
+
+artifacts:
+  dir: artifacts

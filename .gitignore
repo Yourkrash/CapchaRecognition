@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Poetry
+.poetry/
+node_modules/
+
+# Hydra outputs
+outputs/
+multirun/
+
+# PyTorch / training artifacts
+checkpoints/
+artifacts/
+models/
+mlruns/
+plots/*.png
+
+# Data (managed by DVC)
+data/raw/
+data/infer_samples/
+
+# DVC
+.dvc/cache/
